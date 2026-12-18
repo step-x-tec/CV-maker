@@ -9,11 +9,11 @@ ALL = PAGES + ARTICLES
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PUB = os.path.join(ROOT, 'public')
-BASE = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get('SITE_BASE', 'https://cvxmaker.netlify.app')).rstrip('/')
+BASE = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get('SITE_BASE', 'https://eprofilio.netlify.app')).rstrip('/')
 TODAY = os.environ.get('SEO_DATE', datetime.date.today().isoformat())
 E = html.escape
-SITE = 'CVxMaker'
-OG_IMG = BASE + '/assets/og-cvxmaker.png'
+SITE = 'eProfilio'
+OG_IMG = BASE + '/assets/og-eprofilio.png'
 GSC_TOKEN = 'jPniFugUSK36Cj67q9cHcqI7tHJomW1wsIybUcWMcC0'   # Google Search Console (balise de vérification)
 
 def jl(obj):
@@ -89,7 +89,7 @@ def page_html(p):
 <style>{CSS}</style>
 </head>
 <body>
-<header class="nav"><div class="wrap"><a class="logo" href="/"><img src="/icons/logo-96.png" alt="" width="28" height="28">CVxMaker</a><a class="btn" href="/app/">Créer mon CV</a></div></header>
+<header class="nav"><div class="wrap"><a class="logo" href="/"><img src="/icons/logo-96.png" alt="" width="28" height="28">eProfilio</a><a class="btn" href="/app/">Créer mon CV</a></div></header>
 <main class="wrap">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › {E(SHORT[p['slug']])}</nav>
 <h1>{E(p['h1'])}</h1>
@@ -100,7 +100,7 @@ def page_html(p):
 <h2>À lire aussi</h2>
 <ul class="rel">{rel}</ul>
 </main>
-<footer><div class="wrap"><a href="/">Accueil</a><a href="/modeles-de-cv">Modèles</a><a href="/lettre-de-motivation">Lettres</a><a href="/guides">Tous les guides</a><a href="/confidentialite.html">Confidentialité</a><p>© 2026 CVxMaker</p></div></footer>
+<footer><div class="wrap"><a href="/">Accueil</a><a href="/modeles-de-cv">Modèles</a><a href="/lettre-de-motivation">Lettres</a><a href="/guides">Tous les guides</a><a href="/confidentialite.html">Confidentialité</a><p>© 2026 eProfilio</p></div></footer>
 </body>
 </html>
 """
@@ -120,7 +120,7 @@ def build_home():
     s = open(path, encoding='utf-8').read()
     if 'data-seo="v1"' not in s:   # déjà patché : seules les balises dépendantes du domaine sont régénérées
         s = sub1(s, '<html lang="fr" style="color-scheme:only light">', '<html lang="fr" style="color-scheme:only light" data-seo="v1">', 'html tag')
-    title = 'Créer un CV gratuit en ligne : modèles et PDF | CVxMaker'
+    title = 'Créer un CV gratuit en ligne : modèles et PDF | eProfilio'
     desc = "Créez un CV professionnel gratuit depuis votre téléphone : 50 modèles, score ATS, lettre de motivation, export PDF. Adapté à l'Afrique francophone."
     head = f"""<!--SEO-HEAD-->
 <meta name="description" content="{E(desc)}">
@@ -149,7 +149,7 @@ def build_home():
         # H1 orienté requête + ticker conservé en sous-titre
         s = sub1(s, '<div class="eyebrow">+280 personnes créent leur CV en ce moment</div>\n  <h1>Le CV parfait pour <span class="ticker" id="ticker">Médecin</span></h1>',
                  '<div class="eyebrow" data-seo-body="v1">Gratuit · Sur téléphone · Export PDF et Word</div>\n  <h1>Créer un CV professionnel gratuit en ligne</h1>\n  <p class="hero-sub" style="font-size:20px;font-weight:700;color:var(--nav);margin:0 auto 4px">Le CV parfait pour <span class="ticker" id="ticker">Médecin</span></p>', 'hero h1')
-        s = sub1(s, '<div class="stat-live"><b id="statCount">14 382</b> CVs créés sur CVxMaker</div>', '', 'compteur')
+        s = sub1(s, '<div class="stat-live"><b id="statCount">14 382</b> CVs créés sur eProfilio</div>', '', 'compteur')
         s = sub1(s, "let base = 14382;\nsetInterval(()=>{\n  base += Math.floor(Math.random()*3);\n  document.getElementById('statCount').textContent = base.toLocaleString('fr-FR');\n}, 5000);\n", '', 'compteur js')
         # FAQ statique (visible par les robots) : même balisage que le rendu JS
         faq_html = ''.join(f'<div class="faq-item" id="faq{i}"><div class="faq-q" onclick="document.getElementById(\'faq{i}\').classList.toggle(\'open\')">{E(q)}<span>+</span></div><div class="faq-a">{E(a)}</div></div>' for i, (q, a) in enumerate(HOME_FAQ))
@@ -167,7 +167,7 @@ def build_home():
                 '<div class="feat-grid">' + ''.join(f'<a class="feat-card" href="/{p["slug"]}" style="display:block"><h3>{E(SHORT[p["slug"]])}</h3><p>{E(p["desc"])}</p></a>' for p in PAGES) + '</div></div></section>\n\n')
         s = sub1(s, '<section id="faq"', sect + '<section id="faq"', 'guides section')
         s = sub1(s, '<a href="#faq">FAQ</a></div>', '<a href="#guides">Guides</a><a href="#faq">FAQ</a></div>', 'nav guides')
-        s = s.replace('<img class="logo-img" style="width:28px;height:28px;border-radius:8px;display:block" alt=""', '<img class="logo-img" style="width:28px;height:28px;border-radius:8px;display:block" alt="Logo CVxMaker" width="28" height="28"', 1)
+        s = s.replace('<img class="logo-img" style="width:28px;height:28px;border-radius:8px;display:block" alt=""', '<img class="logo-img" style="width:28px;height:28px;border-radius:8px;display:block" alt="Logo eProfilio" width="28" height="28"', 1)
     write(path, s)
 
 def build_webp():
@@ -233,10 +233,10 @@ def build_perf():
 
 def hub_html():
     url = BASE + '/guides'
-    title = 'Guides CV, lettre de motivation et candidature | CVxMaker'
+    title = 'Guides CV, lettre de motivation et candidature | eProfilio'
     desc = "Tous nos guides : créer un CV, modèles, lettre de motivation, ATS, CV en anglais, entretien, démission. Conseils concrets pour réussir sa candidature."
     cards = ''.join(f'<li><a href="/{p["slug"]}"><b>{E(p["h1"])}</b><br><span style="font-weight:400;color:#5d5868">{E(p["desc"])}</span></a></li>' for p in ALL)
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides CVxMaker", "url": url, "inLanguage": "fr",
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides eProfilio", "url": url, "inLanguage": "fr",
           "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/{p['slug']}", "name": p['h1']} for i, p in enumerate(ALL)]}}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": BASE + '/'}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": url}]}
@@ -260,7 +260,7 @@ def hub_html():
 <style>{CSS}</style>
 </head>
 <body>
-<header class="nav"><div class="wrap"><a class="logo" href="/"><img src="/icons/logo-96.png" alt="" width="28" height="28">CVxMaker</a><a class="btn" href="/app/">Créer mon CV</a></div></header>
+<header class="nav"><div class="wrap"><a class="logo" href="/"><img src="/icons/logo-96.png" alt="" width="28" height="28">eProfilio</a><a class="btn" href="/app/">Créer mon CV</a></div></header>
 <main class="wrap">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › Guides</nav>
 <h1>Guides : CV, lettres et candidature</h1>
@@ -268,7 +268,7 @@ def hub_html():
 <ul class="rel" style="grid-template-columns:1fr">{cards}</ul>
 <div class="cta"><p>Prêt à passer à l'action ?</p><a class="btn" href="/app/">Créer mon CV gratuitement</a></div>
 </main>
-<footer><div class="wrap"><a href="/">Accueil</a><a href="/modeles-de-cv">Modèles</a><a href="/lettre-de-motivation">Lettres</a><a href="/confidentialite.html">Confidentialité</a><p>© 2026 CVxMaker</p></div></footer>
+<footer><div class="wrap"><a href="/">Accueil</a><a href="/modeles-de-cv">Modèles</a><a href="/lettre-de-motivation">Lettres</a><a href="/confidentialite.html">Confidentialité</a><p>© 2026 eProfilio</p></div></footer>
 </body>
 </html>
 """
@@ -306,12 +306,12 @@ def build_og():
         return ImageFont.load_default()
     logo = Image.open(os.path.join(PUB, 'icons', 'icon-512.png')).convert('RGBA').resize((150, 150))
     im.paste(logo, (80, 80), logo)
-    d.text((255, 112), 'CVxMaker', font=F(64, True), fill='white')
+    d.text((255, 112), 'eProfilio', font=F(64, True), fill='white')
     d.text((80, 300), 'Créez un CV professionnel', font=F(70, True), fill='white')
     d.text((80, 385), 'gratuit, depuis votre téléphone', font=F(70, True), fill='#FFA631')
     d.text((80, 520), '50 modèles  ·  Score ATS  ·  Lettres  ·  Export PDF', font=F(34), fill='#cbd5e1')
     os.makedirs(os.path.join(PUB, 'assets'), exist_ok=True)
-    im.save(os.path.join(PUB, 'assets', 'og-cvxmaker.png'), optimize=True)
+    im.save(os.path.join(PUB, 'assets', 'og-eprofilio.png'), optimize=True)
 
 if __name__ == '__main__':
     build_og(); build_webp(); build_pages(); build_home(); build_perf(); link_hub_home(); build_files()

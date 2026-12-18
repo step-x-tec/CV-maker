@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin.html
 Disallow: /admin/
 
-Sitemap: https://cvxmaker.netlify.app/sitemap.xml
+Sitemap: https://eprofilio.netlify.app/sitemap.xml

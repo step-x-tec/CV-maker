@@ -1,4 +1,4 @@
-# CVxMaker — Guide de déploiement
+# eProfilio — Guide de déploiement
 
 Suivez les étapes dans l'ordre. Comptez 30 à 45 minutes la première fois.
 
@@ -38,7 +38,7 @@ Si vous aviez déjà exécuté l'ancien `SQL_STEP2_CREATE.sql` sur ce projet, ex
 - **Providers → Email** : activé (déjà par défaut)
 - **Providers → Google** : activez-le, renseignez le Client ID / Secret Google, et ajoutez l'URL de redirection affichée par Supabase dans votre config Google Cloud Console
 - **Providers → Phone** : activez-le et configurez un fournisseur SMS (Twilio, Vonage…) si vous voulez garder la connexion par OTP. Sans ça, l'onglet "Téléphone" du formulaire échouera proprement (l'email/mot de passe et Google continueront de fonctionner).
-- **URL Configuration** : renseignez votre **Site URL** finale (ex. `https://cvxmaker.exemple.com`) et ajoutez-la aux **Redirect URLs**
+- **URL Configuration** : renseignez votre **Site URL** finale (ex. `https://eprofilio.exemple.com`) et ajoutez-la aux **Redirect URLs**
 
 ## 4. Edge Functions (`supabase/functions/`)
 
@@ -82,9 +82,9 @@ Ce dossier est déjà un dépôt Git initialisé avec un premier commit. Il ne v
 ### 7.1 Créer le dépôt GitHub et pousser
 
 ```bash
-cd smartcv-deploy
+cd eprofilio-deploy
 # Créez d'abord un dépôt VIDE sur github.com (sans README ni licence), puis :
-git remote add origin https://github.com/VOTRE-COMPTE/smartcv-pro.git
+git remote add origin https://github.com/VOTRE-COMPTE/eprofilio.git
 git branch -M main
 git push -u origin main
 ```
@@ -194,11 +194,11 @@ Modèles français prêts à coller dans `supabase/templates/` (guide : `supabas
 
 ## Référencement (SEO) — v17
 
-- Nouveau : 7 pages de guides (`public/*.html` listées dans `public/sitemap.xml`), balises de partage, données structurées, `robots.txt`, `llms.txt`, image `assets/og-cvxmaker.png`.
+- Nouveau : 7 pages de guides (`public/*.html` listées dans `public/sitemap.xml`), balises de partage, données structurées, `robots.txt`, `llms.txt`, image `assets/og-eprofilio.png`.
 - Tout est généré par `python3 tools/build_seo.py [https://votre-domaine.com]` (contenu dans `tools/seo_content.py`). Relancez-le après achat d'un domaine, puis redéployez.
 - L'éditeur `/app` et les CV partagés `/cv/*` sont en `noindex` (voir `netlify.toml`).
 - Étapes à faire de votre côté (Search Console, Bing, domaine, profils, liens) : voir `SEO-PLAN.md`.
-- Service worker : `cvxmaker-v17`.
+- Service worker : `eprofilio-v17 (ancien nom : cvxmaker-v17)`.
 - v17 (passe 2) : hub `/guides` + 8 articles, vitesse/accessibilité de l'accueil, `tools/indexnow.py` (à lancer après chaque déploiement pour prévenir Bing).
 
 
@@ -268,7 +268,7 @@ Avant : le navigateur téléchargeait un modèle (110 Mo pour la traduction, ~40
 - Aucune migration SQL. Le quota IA gratuit reste celui de votre table (3/jour en plan gratuit).
 
 ## v35 — Diagnostic de l'IA
-Ouvrez l'application avec `?aidebug` (ex. https://cvxmaker.netlify.app/app.html?aidebug) : quand l'IA hébergée échoue, le code d'erreur exact (HTTP 404 / 503 / 502…) s'affiche dans l'assistant.
+Ouvrez l'application avec `?aidebug` (ex. https://eprofilio.netlify.app/app.html?aidebug) : quand l'IA hébergée échoue, le code d'erreur exact (HTTP 404 / 503 / 502…) s'affiche dans l'assistant.
 
 ## v35b — ai-chat : diagnostic Groq + modèle de secours
 La fonction renvoie « IA indisponible (Groq 401) » (code HTTP seul) et essaie `llama-3.1-8b-instant` si le modèle principal est refusé. **Redéployer : `supabase functions deploy ai-chat`.**
@@ -283,3 +283,20 @@ La fonction renvoie « IA indisponible (Groq 401) » (code HTTP seul) et essaie 
 - Modale Tarifs adaptée à l'écran ; règles mobiles revues.
 - CV : plus de puces vides, date de naissance lisible (« 12 avril 1992 »).
 - Aucune migration Supabase requise. Redéployer le site (cache SW passé à v37).
+
+## v38 — Nouvelle identité : eProfilio
+Le produit s'appelle désormais **eProfilio** (ex-CVxMaker). Nouveau logo (document avec profil + pastille orange « e » sur fond indigo), favicon, icônes PWA, image de partage `assets/og-eprofilio.png`, e-mails, pages légales, pages SEO, `manifest.json`, `sitemap.xml`, `llms.txt`.
+Le domaine par défaut du code est **https://eprofilio.netlify.app**. Si vous choisissez un autre domaine (ex. eprofilio.com), faites un rechercher/remplacer de `eprofilio.netlify.app` dans tout le dossier.
+
+À faire de votre côté :
+1. **Netlify** : Site configuration → Change site name → `eprofilio` (ou ajoutez votre domaine propre), puis redéployez le dossier.
+2. **Supabase → Authentication → URL Configuration** : nouvelle *Site URL* + ajouter l'URL dans *Redirect URLs* (garder l'ancienne quelques semaines).
+3. **Supabase → Edge Functions → Secrets** : `SITE_URL` = nouvelle URL, puis `supabase functions deploy create-payment`.
+4. **E-mails Supabase** : recoller les modèles de `supabase/templates/` (voir LISEZ-MOI.md) et les objets de `subjects.json`.
+5. **Google OAuth** (si utilisé) : nom de l'application « eProfilio » et logo `eprofilio-logo-google-120.png`.
+6. **Search Console / Bing** : ajouter la nouvelle propriété, soumettre `sitemap.xml`, puis `python3 tools/indexnow.py`. L'ancien nom disparaîtra progressivement des résultats.
+7. **Contact** : renseigner `CONTACT_EMAIL` dans `config.js` et `.well-known/security.txt`.
+8. Le service worker passe à `eprofilio-v39` (les anciens caches `cvxmaker-*` sont supprimés automatiquement).
+
+## v39 — Titres de sections cohérents sur les CV
+Les titres des sections ajoutées (Certifications, Distinctions, Références, Projets, Logiciels, Qualités, Contact…) reprennent maintenant automatiquement le style des titres principaux du modèle (pastille, bandeau, filet, couleur…) au lieu d'un petit titre générique. Vérifié sur les 51 modèles, en français et en anglais (aucun titre invisible). Aucune migration Supabase ; redéployer le site (cache `eprofilio-v39`).

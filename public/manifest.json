@@ -1,6 +1,6 @@
 {
-  "name": "CVxMaker — Créateur de CV",
-  "short_name": "CVxMaker",
+  "name": "eProfilio — Créateur de CV",
+  "short_name": "eProfilio",
   "description": "Créez un CV professionnel en quelques minutes, directement depuis votre téléphone ou votre ordinateur.",
   "id": "/app/",
   "start_url": "/app/?source=pwa",

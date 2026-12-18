@@ -1,5 +1,5 @@
 -- ============================================================================
--- CVxMaker — Durcissement n°2 (v33) : anti-flood, limites de taille, jetons
+-- eProfilio — Durcissement n°2 (v33) : anti-flood, limites de taille, jetons
 -- À exécuter APRÈS 20261101000000_security_audit.sql
 -- ============================================================================
 

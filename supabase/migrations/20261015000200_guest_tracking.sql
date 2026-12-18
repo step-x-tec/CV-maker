@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════
--- CVxMaker — SUIVI DES VISITEURS SANS COMPTE (« invités »)
+-- eProfilio — SUIVI DES VISITEURS SANS COMPTE (« invités »)
 -- Un visiteur qui remplit un CV sans créer de compte reçoit un identifiant
 -- unique (guest_profiles) ; ses CV enregistrés / exportés sont conservés
 -- (guest_cvs) avec un jeton de lien. Visible uniquement par un admin.

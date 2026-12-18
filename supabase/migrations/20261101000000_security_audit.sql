@@ -1,5 +1,5 @@
 -- ============================================================================
--- CVxMaker — Audit de sécurité (v32)
+-- eProfilio — Audit de sécurité (v32)
 -- ============================================================================
 -- 1) FAILLE CRITIQUE corrigée : le déclencheur protect_profile_columns() était SECURITY DEFINER.
 --    Dans une fonction SECURITY DEFINER, current_user vaut le PROPRIÉTAIRE (postgres), jamais « authenticated » :

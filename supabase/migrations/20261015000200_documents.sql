@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════
--- CVxMaker — DOCUMENTS DE CANDIDATURE (lettres de motivation, demandes
+-- eProfilio — DOCUMENTS DE CANDIDATURE (lettres de motivation, demandes
 -- d'emploi / de stage, candidatures spontanées), synchronisés par compte.
 -- Chaque utilisateur ne voit que ses propres documents ; un admin peut les
 -- lire (support). Script idempotent (relançable sans risque).

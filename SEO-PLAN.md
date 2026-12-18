@@ -1,4 +1,4 @@
-# CVxMaker — Plan de référencement (SEO)
+# eProfilio — Plan de référencement (SEO)
 
 ## Ce qui est réaliste
 
@@ -6,7 +6,7 @@ Aucun site ne peut être garanti n°1 sur 100 % des recherches : Google, Bing, T
 
 Ce qui est atteignable, et ce que ce plan vise :
 1. Être **bien classé sur des requêtes précises** où la concurrence est faible : « cv Afrique francophone », « cv compatible ATS gratuit », « faire un cv sur téléphone », « lettre de motivation Togo », etc.
-2. Être **le premier résultat quand on cherche « CVxMaker »** (recherche de marque) : c'est le plus facile et le plus fiable.
+2. Être **le premier résultat quand on cherche « eProfilio »** (recherche de marque) : c'est le plus facile et le plus fiable.
 3. Monter progressivement sur les requêtes plus larges grâce au contenu, aux liens et à la durée. Comptez **3 à 6 mois** avant des résultats visibles.
 
 ## Ce qui est déjà fait dans le code (cette mise à jour)
@@ -36,8 +36,8 @@ Indexation rapide : `python3 tools/indexnow.py` prévient Bing, Yandex et d'autr
 
 1. **Déployer** cette version sur Netlify.
 2. **Google Search Console** (search.google.com/search-console) → ajouter le site, vérifier la propriété, **envoyer `sitemap.xml`**, puis « Inspecter l'URL » → « Demander une indexation » pour la page d'accueil et les 7 pages. Faire pareil avec **Bing Webmaster Tools** (couvre aussi DuckDuckGo et Ecosia).
-3. **Domaine propre** : `cvxmaker.netlify.app` est un sous-domaine partagé, moins bien perçu et impossible à protéger. Un domaine à vous (`cvxmaker.com`, ou un `.fr`/`.tg`/`.sn` selon la cible) aide la confiance, la recherche de marque et le consentement Google OAuth. Après achat : régénérer avec le nouveau domaine, ajouter les redirections de l'ancien vers le nouveau.
-4. **Profils de marque** avec le même nom, le logo V4 et un lien vers le site : Facebook, Instagram, TikTok, YouTube, LinkedIn, X. Ils occupent les premiers résultats de « CVxMaker » et fournissent des liens.
+3. **Domaine propre** : `eprofilio.netlify.app` est un sous-domaine partagé, moins bien perçu et impossible à protéger. Un domaine à vous (`eprofilio.com`, ou un `.fr`/`.tg`/`.sn` selon la cible) aide la confiance, la recherche de marque et le consentement Google OAuth. Après achat : régénérer avec le nouveau domaine, ajouter les redirections de l'ancien vers le nouveau.
+4. **Profils de marque** avec le même nom, le logo V4 et un lien vers le site : Facebook, Instagram, TikTok, YouTube, LinkedIn, X. Ils occupent les premiers résultats de « eProfilio » et fournissent des liens.
 5. **Vidéos** (celles que nous produisons) : titre commençant par la requête (« Faire un CV sur téléphone — gratuit »), description avec le lien et 3–5 mots-clés, sous-titres activés, publication sur TikTok, Reels, Shorts et YouTube. YouTube et TikTok sont aussi des moteurs de recherche en Afrique francophone.
 6. **Liens entrants** (le facteur n°1 sur les requêtes concurrentielles) : annuaires d'applications et de produits (Product Hunt, AlternativeTo…), groupes d'emploi et d'étudiants (Facebook, WhatsApp, Telegram), universités et centres de formation, blogs emploi africains, presse locale tech. Proposez-leur un guide utile, pas seulement un lien.
 7. **Avis réels** : demandez à vos utilisateurs de laisser un avis sur Google (fiche d'établissement si vous avez une adresse) et sur le site. Ne publiez jamais de faux avis.

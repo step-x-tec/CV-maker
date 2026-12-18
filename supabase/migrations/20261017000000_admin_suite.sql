@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════════
--- CVxMaker — SUITE ADMIN : rôles, statistiques, gestion utilisateurs / CV /
+-- eProfilio — SUITE ADMIN : rôles, statistiques, gestion utilisateurs / CV /
 -- paiements, notes internes, journal d'audit, réglages du site.
 --
 -- • Toutes les fonctions sont SECURITY DEFINER et vérifient le RÔLE de l'appelant

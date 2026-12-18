@@ -1,5 +1,5 @@
 -- ═════════════════════════════════════════════════════════════════════════════
--- CVxMaker — PRÉSENCE DES UTILISATEURS + CAMPAGNES PUBLICITAIRES
+-- eProfilio — PRÉSENCE DES UTILISATEURS + CAMPAGNES PUBLICITAIRES
 --
 --  1. Présence : « en ligne », actifs 24 h / 7 j / 30 j réellement renseignés
 --     (jusqu'ici rien n'écrivait profiles.last_seen_at → compteurs à zéro).

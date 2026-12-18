@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════
--- SmartCV Pro — TÉMOIGNAGES PUBLICS (avis laissés par les visiteurs de la
+-- eProfilio — TÉMOIGNAGES PUBLICS (avis laissés par les visiteurs de la
 -- landing page, validés par un admin avant publication)
 -- Distinct de public.feedback (feedback interne, réservé aux comptes
 -- connectés) : ici n'importe qui, connecté ou non, peut soumettre un avis

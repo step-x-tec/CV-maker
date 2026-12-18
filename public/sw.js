@@ -1,9 +1,9 @@
-// CVxMaker — Service Worker
+// eProfilio — Service Worker
 // Permet l'installation de l'app (PWA) et un fonctionnement correct hors-ligne
 // pour l'éditeur déjà visité. Ne met jamais en cache les appels Supabase
 // (API externe, toujours en réseau) ni les requêtes non-GET.
 
-const SW_VERSION = 'cvxmaker-v37';
+const SW_VERSION = 'eprofilio-v40';
 const SHELL_CACHE = SW_VERSION + '-shell';
 
 const SHELL_FILES = [
@@ -33,7 +33,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) => Promise.all(
-      names.filter((n) => n.startsWith('cvxmaker-') && n !== SHELL_CACHE).map((n) => caches.delete(n))
+      names.filter((n) => (n.startsWith('eprofilio-') || n.startsWith('cvxmaker-')) && n !== SHELL_CACHE).map((n) => caches.delete(n))
     )).then(() => self.clients.claim())
   );
 });

@@ -1,4 +1,4 @@
-/* CVxMaker — rendu des annonces (partagé : application + aperçu de l'admin)
+/* eProfilio — rendu des annonces (partagé : application + aperçu de l'admin)
  *
  *  AdsRender.show(ad, { preview, container, onEvent(type), onClose })  → { close(), el }
  *  AdsEngine.init({ sb, getUser, canShow })  /  AdsEngine.trigger(placement)
@@ -151,7 +151,7 @@
         case 'link': var u = safeUrl(v); if (u) { var a = w.open(u, '_blank', 'noopener,noreferrer'); if (!a) w.location.href = u; } break;
         case 'app': try { if (opt.onAppAction) opt.onAppAction(v); } catch (e) { } close('action'); break;
         case 'copy': copy(v, function () { if (node) { node.textContent = '✓ Copié : ' + v.slice(0, 24); node.classList.add('done'); } else if (w.AdsRender.toast) w.AdsRender.toast('✓ Copié : ' + v.slice(0, 24)); }); break;
-        case 'share': var txt = v || ad.title || 'CVxMaker'; try { if (w.navigator.share) { w.navigator.share({ text: txt, url: w.location.origin }).catch(function () { }); break; } } catch (e) { } copy(txt + ' ' + w.location.origin, function () { if (node) node.textContent = '✓ Lien copié'; }); break;
+        case 'share': var txt = v || ad.title || 'eProfilio'; try { if (w.navigator.share) { w.navigator.share({ text: txt, url: w.location.origin }).catch(function () { }); break; } } catch (e) { } copy(txt + ' ' + w.location.origin, function () { if (node) node.textContent = '✓ Lien copié'; }); break;
         case 'whatsapp': var pr = v.split('|'), num = pr.length > 1 ? pr[0].replace(/\D/g, '') : '', msg = pr.length > 1 ? pr.slice(1).join('|') : v; w.open('https://wa.me/' + num + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer'); break;
         case 'mailto': if (/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(v)) w.location.href = 'mailto:' + v; break;
         case 'tel': if (/^\+?[0-9 ().-]{5,20}$/.test(v)) w.location.href = 'tel:' + v.replace(/[^0-9+]/g, ''); break;

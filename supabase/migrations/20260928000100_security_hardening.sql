@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════
--- SmartCV Pro — DURCISSEMENT SÉCURITÉ (à exécuter APRÈS le schéma de base)
+-- eProfilio — DURCISSEMENT SÉCURITÉ (à exécuter APRÈS le schéma de base)
 -- Corrige les failles trouvées dans le schéma initial :
 --  1. Élévation de privilège : un utilisateur pouvait faire UPDATE profiles SET is_admin=true / plan='pro'
 --  2. Récursion infinie des politiques RLS (les politiques "admin" interrogeaient profiles depuis profiles)

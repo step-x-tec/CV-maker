@@ -1,4 +1,4 @@
-/* CVxMaker admin — Campagnes publicitaires + Utilisateurs en direct
+/* eProfilio admin — Campagnes publicitaires + Utilisateurs en direct
  * Chargé après le script principal de admin.html (utilise ses helpers : $, esc, nf, rpc, toast, ask, openModal, closeAll, lineChart, bars, donut…)
  */
 (function () {
@@ -242,7 +242,7 @@
   }
 
   function applyUtm(url, name) {
-    try { var u = new URL(url); if (!u.searchParams.has('utm_source')) { u.searchParams.set('utm_source', 'cvxmaker'); u.searchParams.set('utm_medium', 'app_ad'); u.searchParams.set('utm_campaign', slug(name)); } return u.href; } catch (e) { return url; }
+    try { var u = new URL(url); if (!u.searchParams.has('utm_source')) { u.searchParams.set('utm_source', 'eprofilio'); u.searchParams.set('utm_medium', 'app_ad'); u.searchParams.set('utm_campaign', slug(name)); } return u.href; } catch (e) { return url; }
   }
   function validate(a, publish) {
     if (!a.name) return 'Donnez un nom interne à la campagne.';
@@ -337,7 +337,7 @@
   /* ═════════════ UTILISATEURS EN DIRECT ═════════════ */
   var LIVE_DAYS = 30;
   PAGEFN.live = async function pageLive() {
-    $('mainArea').innerHTML = pageHead('Utilisateurs en direct', 'Combien de personnes utilisent CVxMaker, maintenant et dans le temps',
+    $('mainArea').innerHTML = pageHead('Utilisateurs en direct', 'Combien de personnes utilisent eProfilio, maintenant et dans le temps',
       '<div class="chips">' + [14, 30, 90].map(function (d) { return '<span class="chip ' + (d === LIVE_DAYS ? 'on' : '') + '" onclick="LIVE_DAYS_SET(' + d + ')">' + d + ' j</span>'; }).join('') + '</div>') + '<div id="liveBody">' + loading() + '</div>';
     await draw(); AUTO = setInterval(draw, 30000);
   };

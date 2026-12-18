@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════
--- CVxMaker — SUIVI DU PARCOURS (entonnoir de conversion)
+-- eProfilio — SUIVI DU PARCOURS (entonnoir de conversion)
 -- Événements anonymes (sans données personnelles) : visite, clic sur le
 -- bouton principal, ouverture de l'éditeur, export PDF, etc. + source (UTM).
 -- Aucune lecture publique ; seul un admin lit les chiffres agrégés.

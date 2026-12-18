@@ -1,4 +1,4 @@
-/* CVxMaker — Assistant de contenu (100 % local, sans API ni envoi de données)
+/* eProfilio — Assistant de contenu (100 % local, sans API ni envoi de données)
    Propose, selon le poste visé et le niveau d'expérience :
    • des profils (résumés) prêts à l'emploi, en 3 styles ;
    • des compétences adaptées au métier ;

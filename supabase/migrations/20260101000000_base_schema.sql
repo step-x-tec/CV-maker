@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════
--- SmartCV — PARTIE 2: CRÉATION COMPLÈTE
+-- eProfilio — PARTIE 2: CRÉATION COMPLÈTE
 -- Exécuter APRÈS que STEP1_DROP soit "Success"
 -- ════════════════════════════════════════
 

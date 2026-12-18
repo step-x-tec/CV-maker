@@ -1,6 +1,6 @@
 // Edge Function : create-payment
 // Crée une transaction CinetPay pour l'UTILISATEUR CONNECTÉ (identité lue dans son JWT, jamais dans le corps de la requête).
-// Secrets requis :  CINETPAY_APIKEY, CINETPAY_SITE_ID, SITE_URL (ex: https://smartcv.netlify.app)
+// Secrets requis :  CINETPAY_APIKEY, CINETPAY_SITE_ID, SITE_URL (ex: https://eprofilio.netlify.app)
 // Optionnels     :  CINETPAY_CHANNELS (défaut MOBILE_MONEY ; "ALL" ajoute la carte bancaire), ALLOWED_ORIGINS (liste séparée par des virgules)
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "jsr:@supabase/supabase-js@2";
@@ -63,13 +63,13 @@ Deno.serve(async (req: Request) => {
   const payload: Record<string, unknown> = {
     apikey: env("CINETPAY_APIKEY"), site_id: env("CINETPAY_SITE_ID"),
     transaction_id: transactionId, amount, currency: "XOF", lang: "fr", channels: CHANNELS,
-    description: `Abonnement SmartCV ${plan} ${period === "y" ? "annuel" : "mensuel"}`,
+    description: `Abonnement eProfilio ${plan} ${period === "y" ? "annuel" : "mensuel"}`,
     notify_url: `${env("SUPABASE_URL")}/functions/v1/cinetpay-webhook`,
     return_url: `${SITE_URL}/app/?payment=return&tx=${transactionId}`,
     metadata: user.id,
   };
   if (CHANNELS.includes("ALL") || CHANNELS.includes("CREDIT_CARD")) {
-    Object.assign(payload, { customer_id: user.id, customer_name: "Client", customer_surname: "SmartCV", customer_email: user.email ?? "",
+    Object.assign(payload, { customer_id: user.id, customer_name: "Client", customer_surname: "eProfilio", customer_email: user.email ?? "",
       customer_phone_number: "+22500000000", customer_address: "N/A", customer_city: "N/A", customer_country: "CI", customer_state: "CI", customer_zip_code: "00000" });
   }
   const res = await fetch("https://api-checkout.cinetpay.com/v2/payment", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });

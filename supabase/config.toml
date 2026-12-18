@@ -1,5 +1,5 @@
 # Configuration minimale pour `supabase functions deploy`
-project_id = "cvxmaker"
+project_id = "eprofilio"
 
 # CinetPay appelle ce webhook de serveur à serveur : il ne peut pas envoyer de JWT Supabase.
 # La sécurité vient de la re-vérification du paiement auprès de CinetPay + du montant enregistré en base.
@@ -12,30 +12,30 @@ verify_jwt = true
 [functions.ai-chat]
 verify_jwt = true
 
-# ── E-mails d'authentification (modèles CVxMaker) ──
+# ── E-mails d'authentification (modèles eProfilio) ──
 # Utilisés en local et par `supabase config push`. Sur Supabase Cloud, vous pouvez aussi les coller à la main
 # (voir supabase/templates/LISEZ-MOI.md).
 [auth.email.template.confirmation]
-subject = "Confirmez votre adresse e-mail — CVxMaker"
+subject = "Confirmez votre adresse e-mail — eProfilio"
 content_path = "./supabase/templates/confirmation.html"
 
 [auth.email.template.recovery]
-subject = "Réinitialisez votre mot de passe CVxMaker"
+subject = "Réinitialisez votre mot de passe eProfilio"
 content_path = "./supabase/templates/recovery.html"
 
 [auth.email.template.magic_link]
-subject = "Votre lien de connexion CVxMaker"
+subject = "Votre lien de connexion eProfilio"
 content_path = "./supabase/templates/magic_link.html"
 
 [auth.email.template.email_change]
-subject = "Confirmez votre nouvelle adresse e-mail — CVxMaker"
+subject = "Confirmez votre nouvelle adresse e-mail — eProfilio"
 content_path = "./supabase/templates/email_change.html"
 
 [auth.email.template.invite]
-subject = "Vous êtes invité(e) sur CVxMaker"
+subject = "Vous êtes invité(e) sur eProfilio"
 content_path = "./supabase/templates/invite.html"
 
 [auth.email.template.reauthentication]
-subject = "Votre code de vérification CVxMaker"
+subject = "Votre code de vérification eProfilio"
 content_path = "./supabase/templates/reauthentication.html"
 

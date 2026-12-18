@@ -369,7 +369,7 @@ function parseCVTextCore(raw){
 function parseCVText(raw){
   try{ return parseCVTextCore(raw); }
   catch(e){
-    try{ console.warn('[CVxMaker] import', e); }catch(_){}
+    try{ console.warn('[eProfilio] import', e); }catch(_){}
     const o=blankCV(), t=String(raw||'');
     const em=t.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/); if(em) o.p.email=em[0];
     o.__un=[{t:t.replace(/\s+/g,' ').trim().slice(0,900),hint:'summary'}];

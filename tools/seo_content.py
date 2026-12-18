@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Contenu des pages SEO de CVxMaker (français). Texte utile et sans chiffres inventés.
+"""Contenu des pages SEO d’eProfilio (français). Texte utile et sans chiffres inventés.
 Chaque page : slug, title (<=60 car.), desc (<=155 car.), h1, intro, sections [(h2, html)], faq [(q, a)]."""
 
 CTA = "Créer mon CV gratuitement"
@@ -7,10 +7,10 @@ CTA = "Créer mon CV gratuitement"
 PAGES = [
  {
   "slug": "creer-un-cv-gratuit",
-  "title": "Créer un CV gratuit en ligne, en 7 étapes | CVxMaker",
+  "title": "Créer un CV gratuit en ligne, en 7 étapes | eProfilio",
   "desc": "Créez un CV professionnel gratuit depuis votre téléphone : 50 modèles, score ATS, export PDF. Guidé en 7 étapes, sans logiciel à installer.",
   "h1": "Créer un CV gratuit en ligne, étape par étape",
-  "intro": "Un bon CV tient en une à deux pages, se lit en quelques secondes et donne envie d'appeler le candidat. Avec CVxMaker, vous le construisez directement sur votre téléphone ou votre ordinateur, guidé en 7 étapes, puis vous l'exportez en PDF.",
+  "intro": "Un bon CV tient en une à deux pages, se lit en quelques secondes et donne envie d'appeler le candidat. Avec eProfilio, vous le construisez directement sur votre téléphone ou votre ordinateur, guidé en 7 étapes, puis vous l'exportez en PDF.",
   "sections": [
    ("Les 7 étapes pour créer votre CV", """<ol>
 <li><b>Modèle</b> : choisissez parmi 50 modèles et une couleur qui vous ressemble.</li>
@@ -26,8 +26,8 @@ PAGES = [
    ("Déjà un CV ? Importez-le", """<p>Vous pouvez importer un CV existant (PDF, Word ou texte collé). La lecture se fait sur votre appareil, le fichier n'est envoyé nulle part, et ce que l'outil ne reconnaît pas avec certitude est placé dans une liste « À classer » plutôt que deviné. Vous corrigez ensuite tout dans l'éditeur.</p>"""),
   ],
   "faq": [
-   ("Peut-on créer un CV gratuitement avec CVxMaker ?", "Oui. Le plan Gratuit permet de créer un CV et de l'exporter en PDF. Les plans payants ajoutent l'export Word, plus d'assistance IA et le partage par lien."),
-   ("Faut-il installer un logiciel ?", "Non. CVxMaker fonctionne dans le navigateur, sur téléphone comme sur ordinateur, et peut s'installer comme une application depuis le navigateur."),
+   ("Peut-on créer un CV gratuitement avec eProfilio ?", "Oui. Le plan Gratuit permet de créer un CV et de l'exporter en PDF. Les plans payants ajoutent l'export Word, plus d'assistance IA et le partage par lien."),
+   ("Faut-il installer un logiciel ?", "Non. eProfilio fonctionne dans le navigateur, sur téléphone comme sur ordinateur, et peut s'installer comme une application depuis le navigateur."),
    ("Combien de temps faut-il pour faire un CV ?", "Comptez environ 10 à 20 minutes si vous avez vos informations sous la main, moins si vous importez un ancien CV."),
    ("Mon CV reste-t-il modifiable ?", "Oui. Vous pouvez le modifier à tout moment, changer de modèle sans retaper vos informations et le retrouver dans « Mes CVs » une fois connecté."),
   ],
@@ -38,19 +38,19 @@ PAGES = [
   "title": "Modèles de CV professionnels : 50 designs PDF et Word",
   "desc": "Découvrez 50 modèles de CV professionnels : sidebar, minimaliste, créatif, corporate. Personnalisez les couleurs et exportez en PDF.",
   "h1": "Modèles de CV professionnels : trouvez le bon design",
-  "intro": "Le modèle ne fait pas le candidat, mais il rend votre parcours lisible. CVxMaker propose 50 modèles personnalisables, du très sobre au plus créatif, pour que chaque métier et chaque pays y trouve son style.",
+  "intro": "Le modèle ne fait pas le candidat, mais il rend votre parcours lisible. eProfilio propose 50 modèles personnalisables, du très sobre au plus créatif, pour que chaque métier et chaque pays y trouve son style.",
   "sections": [
    ("Quel style de modèle choisir ?", """<ul>
 <li><b>Sobre / minimaliste</b> : finance, droit, administration, santé. Une colonne, peu de couleurs, lecture rapide.</li>
 <li><b>Deux colonnes avec bandeau latéral</b> : idéal pour mettre en avant compétences, langues et contact à côté du parcours.</li>
 <li><b>Chronologique (timeline)</b> : pratique quand vous avez plusieurs expériences successives.</li>
 <li><b>Créatif</b> : design, communication, marketing, métiers de l'image. À réserver aux secteurs qui l'acceptent.</li></ul>"""),
-   ("Modèle avec ou sans photo ?", """<p>Dans de nombreux pays francophones d'Afrique, la photo et l'état civil sont courants sur un CV. Dans d'autres contextes, notamment pour des candidatures internationales ou des entreprises qui pratiquent le recrutement à l'aveugle, on préfère s'en passer. CVxMaker vous laisse choisir : vous pouvez masquer la photo et les champs personnels sans changer de modèle.</p>"""),
+   ("Modèle avec ou sans photo ?", """<p>Dans de nombreux pays francophones d'Afrique, la photo et l'état civil sont courants sur un CV. Dans d'autres contextes, notamment pour des candidatures internationales ou des entreprises qui pratiquent le recrutement à l'aveugle, on préfère s'en passer. eProfilio vous laisse choisir : vous pouvez masquer la photo et les champs personnels sans changer de modèle.</p>"""),
    ("Personnalisable sans casser la mise en page", """<p>Couleur d'accent, taille du texte, ordre des sections : vous adaptez le modèle sans le déformer. Vous pouvez aussi changer de modèle à tout moment, vos informations sont conservées.</p>"""),
-   ("Compatibilité avec les logiciels de recrutement", """<p>Beaucoup d'entreprises utilisent des logiciels de tri (ATS). Les modèles très chargés en graphismes peuvent être mal lus. Le score ATS estimé de CVxMaker vous aide à repérer les points faibles avant l'envoi. Voir aussi notre guide sur le <a href="/cv-compatible-ats">CV compatible ATS</a>.</p>"""),
+   ("Compatibilité avec les logiciels de recrutement", """<p>Beaucoup d'entreprises utilisent des logiciels de tri (ATS). Les modèles très chargés en graphismes peuvent être mal lus. Le score ATS estimé d’eProfilio vous aide à repérer les points faibles avant l'envoi. Voir aussi notre guide sur le <a href="/cv-compatible-ats">CV compatible ATS</a>.</p>"""),
   ],
   "faq": [
-   ("Combien de modèles de CV sont disponibles ?", "CVxMaker propose 50 modèles professionnels : sidebar, minimaliste, créatif, corporate, timeline et d'autres."),
+   ("Combien de modèles de CV sont disponibles ?", "eProfilio propose 50 modèles professionnels : sidebar, minimaliste, créatif, corporate, timeline et d'autres."),
    ("Puis-je changer de modèle après avoir rempli mon CV ?", "Oui, vos informations sont conservées quand vous changez de modèle ou de couleur."),
    ("Les modèles sont-ils adaptés au marché africain ?", "Oui, les modèles et le champ « état civil » tiennent compte des usages courants en Afrique francophone, et les modèles sobres conviennent aussi aux candidatures internationales."),
    ("Peut-on télécharger le CV en Word ?", "L'export PDF est disponible dès le plan gratuit ; l'export Word est inclus dans les plans payants."),
@@ -62,23 +62,23 @@ PAGES = [
   "title": "Lettre de motivation : modèle, structure et conseils",
   "desc": "Rédigez une lettre de motivation efficace : structure en 3 paragraphes, formules de politesse, erreurs à éviter. Générée à partir de votre CV.",
   "h1": "Lettre de motivation : structure, formules et erreurs à éviter",
-  "intro": "La lettre de motivation répond à une question simple : pourquoi vous, pour ce poste, dans cette entreprise ? Elle doit tenir sur une page et ne pas répéter le CV. CVxMaker la compose à partir de votre CV, que vous retouchez ensuite librement.",
+  "intro": "La lettre de motivation répond à une question simple : pourquoi vous, pour ce poste, dans cette entreprise ? Elle doit tenir sur une page et ne pas répéter le CV. eProfilio la compose à partir de votre CV, que vous retouchez ensuite librement.",
   "sections": [
    ("La structure en 3 paragraphes", """<ol>
 <li><b>Pourquoi cette entreprise</b> : montrez que vous la connaissez (activité, projet, valeurs) en une ou deux phrases précises.</li>
 <li><b>Pourquoi vous</b> : choisissez deux ou trois réalisations de votre parcours qui répondent aux besoins du poste, avec un résultat concret.</li>
 <li><b>La suite</b> : proposez un entretien et remerciez, sans formule excessive.</li></ol>"""),
-   ("Choisir sa formule de politesse", """<p>La formule finale doit rester cohérente avec le ton de la lettre. Dans l'éditeur de lettres de CVxMaker, vous choisissez la formule de politesse dans une liste (distinguées, respectueuses ou plus courantes) au lieu de l'écrire de mémoire. Un encadré indique aussi si la lettre vous semble prête à envoyer.</p>"""),
+   ("Choisir sa formule de politesse", """<p>La formule finale doit rester cohérente avec le ton de la lettre. Dans l'éditeur de lettres d’eProfilio, vous choisissez la formule de politesse dans une liste (distinguées, respectueuses ou plus courantes) au lieu de l'écrire de mémoire. Un encadré indique aussi si la lettre vous semble prête à envoyer.</p>"""),
    ("Les erreurs les plus fréquentes", """<ul>
 <li>Recopier le CV au lieu de le compléter.</li>
 <li>Envoyer la même lettre à toutes les entreprises sans changer le nom ni le poste.</li>
 <li>Dépasser une page.</li>
 <li>Oublier de relire : une faute dans l'accroche pèse lourd.</li></ul>"""),
-   ("Lettre, demande d'emploi, demande de stage", """<p>Selon la situation, vous aurez besoin d'une lettre de motivation (réponse à une offre), d'une <a href="/demande-d-emploi">demande d'emploi spontanée ou d'une demande de stage</a>. CVxMaker compose chacune à partir des informations de votre CV, avec export PDF et Word (Word dans les plans payants).</p>"""),
+   ("Lettre, demande d'emploi, demande de stage", """<p>Selon la situation, vous aurez besoin d'une lettre de motivation (réponse à une offre), d'une <a href="/demande-d-emploi">demande d'emploi spontanée ou d'une demande de stage</a>. eProfilio compose chacune à partir des informations de votre CV, avec export PDF et Word (Word dans les plans payants).</p>"""),
   ],
   "faq": [
    ("Quelle longueur pour une lettre de motivation ?", "Une page maximum, soit trois paragraphes courts : l'entreprise, votre valeur ajoutée, la suite proposée."),
-   ("Peut-on générer une lettre à partir de son CV ?", "Oui, CVxMaker compose la lettre à partir des informations de votre CV ; vous pouvez ensuite modifier chaque paragraphe."),
+   ("Peut-on générer une lettre à partir de son CV ?", "Oui, eProfilio compose la lettre à partir des informations de votre CV ; vous pouvez ensuite modifier chaque paragraphe."),
    ("Quelle formule de politesse choisir ?", "Une formule classique et respectueuse convient dans la plupart des cas. L'éditeur propose une liste de formules prêtes à choisir."),
    ("La lettre est-elle exportable ?", "Oui, en PDF, et en Word avec les plans payants."),
   ],
@@ -98,7 +98,7 @@ PAGES = [
 <li>La raison du choix de l'entreprise, puis la disponibilité (dates, durée du stage).</li>
 <li>Une formule de politesse et la mention du CV joint.</li></ul>"""),
    ("Demande de stage : points d'attention", """<p>Précisez la durée, la période, le niveau d'études et, si votre école l'exige, la convention de stage. Montrez ce que vous voulez apprendre et ce que vous pouvez déjà apporter (projet, mémoire, compétence technique).</p>"""),
-   ("La composer avec CVxMaker", """<p>L'éditeur de lettres et demandes reprend vos informations de CV, propose une structure et des formules, puis exporte en PDF (et Word avec les plans payants). Ajustez le texte pour qu'il reste personnel : une demande trop générique se reconnaît tout de suite.</p>"""),
+   ("La composer avec eProfilio", """<p>L'éditeur de lettres et demandes reprend vos informations de CV, propose une structure et des formules, puis exporte en PDF (et Word avec les plans payants). Ajustez le texte pour qu'il reste personnel : une demande trop générique se reconnaît tout de suite.</p>"""),
   ],
   "faq": [
    ("Quelle différence avec une lettre de motivation ?", "La lettre de motivation répond à une offre précise ; la demande d'emploi ou de stage est spontanée, sans offre publiée."),
@@ -124,12 +124,12 @@ PAGES = [
 <li>Reprenez naturellement les mots-clés de l'offre (outils, diplômes, intitulés de poste) dans vos missions.</li>
 <li>Écrivez les dates de façon cohérente (mois et année).</li>
 <li>Exportez en PDF texte, pas en image.</li></ul>"""),
-   ("Le score ATS de CVxMaker", """<p>À l'étape de finalisation, CVxMaker affiche un score ATS estimé et des conseils (photo, résumé, compétences manquantes). C'est un indicateur d'aide à la rédaction, pas une garantie : chaque entreprise configure son propre logiciel. Utilisez-le comme une liste de contrôle avant d'envoyer votre CV.</p>"""),
+   ("Le score ATS d’eProfilio", """<p>À l'étape de finalisation, eProfilio affiche un score ATS estimé et des conseils (photo, résumé, compétences manquantes). C'est un indicateur d'aide à la rédaction, pas une garantie : chaque entreprise configure son propre logiciel. Utilisez-le comme une liste de contrôle avant d'envoyer votre CV.</p>"""),
    ("Adapter son CV à chaque offre", """<p>Dupliquez votre CV, changez le résumé et réordonnez les compétences selon l'offre. Gardez des versions distinctes par type de poste dans « Mes CVs ».</p>"""),
   ],
   "faq": [
    ("Qu'est-ce qu'un ATS ?", "Un logiciel de suivi des candidatures qui trie, classe et filtre les CV reçus par une entreprise."),
-   ("Le score ATS de CVxMaker garantit-il que mon CV passera ?", "Non, c'est une estimation qui vous aide à repérer des points faibles. Chaque entreprise utilise son propre paramétrage."),
+   ("Le score ATS d’eProfilio garantit-il que mon CV passera ?", "Non, c'est une estimation qui vous aide à repérer des points faibles. Chaque entreprise utilise son propre paramétrage."),
    ("Faut-il éviter les modèles colorés ?", "Pas nécessairement, mais gardez les informations clés en texte lisible et évitez de les placer dans des images."),
    ("PDF ou Word pour un ATS ?", "Un PDF texte est généralement bien lu ; suivez toujours la consigne indiquée dans l'offre."),
   ],
@@ -138,9 +138,9 @@ PAGES = [
  {
   "slug": "cv-en-anglais",
   "title": "CV en anglais : traduire et adapter son CV français",
-  "desc": "Passez votre CV en anglais sans le recopier : vocabulaire des rubriques, différences avec le CV français, version bilingue dans CVxMaker.",
+  "desc": "Passez votre CV en anglais sans le recopier : vocabulaire des rubriques, différences avec le CV français, version bilingue dans eProfilio.",
   "h1": "CV en anglais : traduire et adapter son CV",
-  "intro": "Traduire un CV mot à mot ne suffit pas : les rubriques, les dates et certaines habitudes diffèrent. CVxMaker peut afficher une version anglaise de votre CV sans toucher à votre original français.",
+  "intro": "Traduire un CV mot à mot ne suffit pas : les rubriques, les dates et certaines habitudes diffèrent. eProfilio peut afficher une version anglaise de votre CV sans toucher à votre original français.",
   "sections": [
    ("Le vocabulaire des rubriques", """<ul>
 <li>Expérience professionnelle → <i>Professional Experience</i></li>
@@ -152,13 +152,13 @@ PAGES = [
 <li>Beaucoup de pays anglophones déconseillent la photo, l'âge et la situation familiale sur le CV.</li>
 <li>Les dates s'écrivent souvent « Jan 2021 – Present ».</li>
 <li>Les phrases commencent par un verbe d'action au passé ou au présent : <i>Led</i>, <i>Managed</i>, <i>Reduced</i>.</li></ul>"""),
-   ("La version anglaise dans CVxMaker", """<p>Dans le panneau de mise en page, le sélecteur « Langue du CV » affiche une version anglaise : les titres de rubriques et les libellés sont traduits immédiatement, et vos textes peuvent être traduits sur votre appareil. Votre CV français n'est jamais modifié, vous revenez au français en un geste. Relisez toujours la traduction avant d'envoyer, car un outil automatique peut se tromper sur un terme métier.</p>"""),
+   ("La version anglaise dans eProfilio", """<p>Dans le panneau de mise en page, le sélecteur « Langue du CV » affiche une version anglaise : les titres de rubriques et les libellés sont traduits immédiatement, et vos textes peuvent être traduits sur votre appareil. Votre CV français n'est jamais modifié, vous revenez au français en un geste. Relisez toujours la traduction avant d'envoyer, car un outil automatique peut se tromper sur un terme métier.</p>"""),
    ("Quand préparer un CV anglais ?", """<p>Pour une entreprise internationale, une ONG, un poste dans un pays anglophone ou une offre rédigée en anglais. Dans ce cas, créez aussi une lettre adaptée et vérifiez les usages locaux.</p>"""),
   ],
   "faq": [
    ("Mon CV français est-il modifié quand je passe en anglais ?", "Non. La version anglaise est une vue : vous revenez au français à tout moment."),
    ("La traduction est-elle parfaite ?", "Non, une traduction automatique doit toujours être relue, surtout pour les termes spécifiques à votre métier."),
-   ("Faut-il garder la photo sur un CV en anglais ?", "Cela dépend du pays. Beaucoup de pays anglophones la déconseillent ; vous pouvez la masquer dans CVxMaker."),
+   ("Faut-il garder la photo sur un CV en anglais ?", "Cela dépend du pays. Beaucoup de pays anglophones la déconseillent ; vous pouvez la masquer dans eProfilio."),
   ],
   "related": ["cv-compatible-ats", "creer-un-cv-gratuit", "cv-afrique-francophone"],
  },
@@ -169,24 +169,24 @@ PAGES = [
   "h1": "Le CV en Afrique francophone : usages et bonnes pratiques",
   "intro": "Les attentes des recruteurs varient d'un pays et d'une entreprise à l'autre. Voici les usages les plus courants en Afrique francophone (Togo, Sénégal, Côte d'Ivoire, Cameroun, RDC, Mali) et la façon de les respecter sans alourdir votre CV.",
   "sections": [
-   ("Photo et état civil", """<p>La photo, la date et le lieu de naissance, la nationalité et parfois la situation familiale figurent souvent sur les CV. CVxMaker prévoit un champ « état civil » que vous remplissez ou masquez selon l'entreprise visée. Pour une candidature à une multinationale ou à l'étranger, privilégiez un CV plus sobre.</p>"""),
+   ("Photo et état civil", """<p>La photo, la date et le lieu de naissance, la nationalité et parfois la situation familiale figurent souvent sur les CV. eProfilio prévoit un champ « état civil » que vous remplissez ou masquez selon l'entreprise visée. Pour une candidature à une multinationale ou à l'étranger, privilégiez un CV plus sobre.</p>"""),
    ("Longueur et structure", """<p>Une page pour un jeune diplômé, deux pages au maximum pour un profil expérimenté. Classez les expériences de la plus récente à la plus ancienne et précisez l'entreprise, la ville, le poste et la période.</p>"""),
    ("Références, diplômes et certifications", """<p>Mentionnez vos diplômes avec l'établissement et l'année, vos certifications professionnelles et, si l'on vous les demande, deux références avec leur accord. Ajoutez les langues parlées : le français, l'anglais et les langues locales sont des atouts.</p>"""),
-   ("Préparer deux versions", """<p>Gardez une version locale (avec les mentions habituelles) et une version internationale (sobre, sans photo ni état civil, éventuellement en anglais). CVxMaker vous permet de dupliquer un CV et d'en garder plusieurs.</p>"""),
-   ("Sur téléphone, sans ordinateur", """<p>Beaucoup de candidats préparent leur CV uniquement sur téléphone. CVxMaker est pensé pour cet usage : édition, aperçu et export PDF depuis le mobile, et fonctionnement hors connexion après une première visite.</p>"""),
+   ("Préparer deux versions", """<p>Gardez une version locale (avec les mentions habituelles) et une version internationale (sobre, sans photo ni état civil, éventuellement en anglais). eProfilio vous permet de dupliquer un CV et d'en garder plusieurs.</p>"""),
+   ("Sur téléphone, sans ordinateur", """<p>Beaucoup de candidats préparent leur CV uniquement sur téléphone. eProfilio est pensé pour cet usage : édition, aperçu et export PDF depuis le mobile, et fonctionnement hors connexion après une première visite.</p>"""),
   ],
   "faq": [
    ("Faut-il mettre une photo sur son CV ?", "C'est courant dans de nombreuses entreprises d'Afrique francophone, mais pas obligatoire. Adaptez-vous à l'entreprise visée."),
    ("Que mettre dans la rubrique état civil ?", "Selon l'usage : date et lieu de naissance, nationalité, situation familiale, permis. Ne mettez que ce qui est utile."),
    ("Quelle longueur pour le CV ?", "Une page pour débuter, deux au maximum pour un profil expérimenté."),
-   ("Peut-on faire son CV sur téléphone ?", "Oui. CVxMaker fonctionne sur mobile et permet d'exporter le CV en PDF."),
+   ("Peut-on faire son CV sur téléphone ?", "Oui. eProfilio fonctionne sur mobile et permet d'exporter le CV en PDF."),
   ],
   "related": ["modeles-de-cv", "lettre-de-motivation", "cv-en-anglais"],
  },
 ]
 
 HOME_FAQ = [
- ("CVxMaker est-il gratuit ?", "Oui, le plan Gratuit permet de créer un CV avec export PDF. Les plans payants débloquent plus d'IA, l'export Word et le partage."),
+ ("eProfilio est-il gratuit ?", "Oui, le plan Gratuit permet de créer un CV avec export PDF. Les plans payants débloquent plus d'IA, l'export Word et le partage."),
  ("Puis-je créer plusieurs CVs ?", "Oui, sans limite, et vous pouvez tous les retrouver dans « Mes CVs »."),
  ("Mes données sont-elles sécurisées ?", "Vos données sont protégées et ne sont pas partagées avec des tiers. La lecture d'un CV importé se fait sur votre appareil."),
  ("Puis-je annuler mon abonnement ?", "Oui, à tout moment, sans engagement."),
@@ -243,7 +243,7 @@ ARTICLES = [
   "sections": [
    ("Ceux qui apportent quelque chose", """<ul><li><b>Sport d'équipe</b> : esprit d'équipe, discipline (« Football, capitaine d'équipe de quartier »).</li><li><b>Bénévolat et associations</b> : engagement, sens des responsabilités.</li><li><b>Lecture, écriture, blog</b> : curiosité, expression. Citez un genre ou un sujet.</li><li><b>Voyages, langues</b> : ouverture, adaptabilité.</li><li><b>Photographie, musique, cuisine</b> : créativité, persévérance.</li></ul>"""),
    ("À éviter", """<ul><li>Les intérêts vagues (« cinéma », « musique ») sans détail.</li><li>Les activités qui n'apportent rien au poste ou peuvent prêter à interprétation.</li><li>Une liste trop longue : trois à cinq éléments suffisent.</li></ul>"""),
-   ("Dans CVxMaker", """<p>À l'étape finale, des suggestions à toucher (Football, Voyages, Cuisine, Bénévolat…) ajoutent un centre d'intérêt en un geste, que vous pouvez ensuite préciser.</p>"""),
+   ("Dans eProfilio", """<p>À l'étape finale, des suggestions à toucher (Football, Voyages, Cuisine, Bénévolat…) ajoutent un centre d'intérêt en un geste, que vous pouvez ensuite préciser.</p>"""),
   ],
   "faq": [
    ("Les loisirs sont-ils obligatoires sur un CV ?", "Non. Si votre CV est déjà plein, vous pouvez les omettre."),
@@ -279,7 +279,7 @@ ARTICLES = [
    ("Contenu", """<ul><li><b>Fautes d'orthographe</b> : relisez à voix haute et faites relire par une autre personne.</li><li><b>Missions vagues</b> : remplacez les tâches par des réalisations (voir notre guide sur la <a href="/decrire-ses-missions-cv">description des missions</a>).</li><li><b>Informations obsolètes</b> : numéro ou e-mail qui ne fonctionne plus.</li><li><b>Trou inexpliqué</b> : mentionnez formation, projet ou activité sur la période.</li></ul>"""),
    ("Forme", """<ul><li>CV trop long : une page pour débuter, deux au maximum.</li><li>Plusieurs polices et couleurs agressives.</li><li>Photo floue ou inadaptée.</li><li>Fichier nommé « CV1 » : préférez « Prénom-Nom-CV.pdf ».</li></ul>"""),
    ("Envoi", """<ul><li>Même CV pour toutes les offres, sans adaptation.</li><li>Lettre qui recopie le CV.</li><li>Adresse e-mail peu professionnelle.</li></ul>"""),
-   ("Vérifier avant d'envoyer", """<p>Utilisez le score ATS de CVxMaker comme liste de contrôle, puis exportez en PDF et relisez le fichier final sur votre téléphone, tel que le recruteur le verra.</p>"""),
+   ("Vérifier avant d'envoyer", """<p>Utilisez le score ATS d’eProfilio comme liste de contrôle, puis exportez en PDF et relisez le fichier final sur votre téléphone, tel que le recruteur le verra.</p>"""),
   ],
   "faq": [
    ("Quelle est l'erreur la plus grave ?", "Les fautes dans l'accroche et les informations de contact incorrectes : elles font écarter un CV immédiatement."),
@@ -332,7 +332,7 @@ ARTICLES = [
   "intro": "Chaque pays a ses usages pour le CV. Avant de postuler à l'étranger, adaptez la forme, la langue et le contenu pour répondre aux attentes locales.",
   "sections": [
    ("Format et contenu", """<ul><li>Beaucoup de pays anglophones et nordiques déconseillent photo, âge, état civil et situation familiale sur le CV.</li><li>Le CV est souvent plus court et plus factuel, centré sur les résultats.</li><li>Les dates s'écrivent selon l'usage local ; soyez cohérent.</li></ul>"""),
-   ("Langue", """<p>Rédigez dans la langue de l'offre. Dans CVxMaker, vous pouvez afficher une <a href="/cv-en-anglais">version anglaise</a> de votre CV sans modifier l'original français, puis relire la traduction.</p>"""),
+   ("Langue", """<p>Rédigez dans la langue de l'offre. Dans eProfilio, vous pouvez afficher une <a href="/cv-en-anglais">version anglaise</a> de votre CV sans modifier l'original français, puis relire la traduction.</p>"""),
    ("Diplômes et expériences", """<p>Expliquez brièvement vos diplômes (niveau, domaine) car leurs noms ne sont pas toujours connus à l'étranger. Précisez les entreprises par leur secteur si elles sont peu connues localement.</p>"""),
    ("Papiers et démarches", """<p>Les conditions de travail pour un étranger (visa, permis) varient fortement : consultez les sites officiels du pays concerné avant de postuler.</p>"""),
   ],

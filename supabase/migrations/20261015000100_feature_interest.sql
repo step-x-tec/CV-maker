@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════
--- CVxMaker — INTÉRÊT POUR LES FONCTIONNALITÉS À VENIR
+-- eProfilio — INTÉRÊT POUR LES FONCTIONNALITÉS À VENIR
 -- Liste « Me prévenir » (lettre de motivation, demande d'emploi/stage,
 -- import de CV). N'importe qui peut s'inscrire ; seul un admin peut lire.
 -- Script idempotent (relançable sans risque).
